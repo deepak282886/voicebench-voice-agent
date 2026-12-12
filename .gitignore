@@ -1,0 +1,16 @@
+venv*/
+__pycache__/
+*.pyc
+.env
+.env.*
+# VoiceBench audio and per-item predictions are benchmark data — never redistributed here.
+# Regenerate with scripts/download_subsets.sh and scripts/run_all.sh.
+data/
+results/*.jsonl
+results/errors_*.md
+results/*_scored.json
+*.log
+!base_run.log
+!spoken_run.log
+!asrmed_run.log
+app_run.log

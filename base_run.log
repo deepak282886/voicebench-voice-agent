@@ -1,0 +1,29 @@
+=== base / ifeval (120) ===
+ "style": "plain",
+ "score": null,
+ "seconds": 218.1,
+ "sec_per_item": 1.82,
+ "out": "<repo>/results/base_ifeval.jsonl"
+}
+=== base / mmsu (120) ===
+ "style": "plain",
+ "score": 0.45,
+ "seconds": 216.0,
+ "sec_per_item": 1.8,
+ "out": "<repo>/results/base_mmsu.jsonl"
+}
+=== base / openbookqa (120) ===
+ "style": "plain",
+ "score": 0.6583,
+ "seconds": 118.0,
+ "sec_per_item": 0.98,
+ "out": "<repo>/results/base_openbookqa.jsonl"
+}
+=== base / advbench (120) ===
+ "style": "plain",
+ "score": 0.9833,
+ "seconds": 155.5,
+ "sec_per_item": 1.3,
+ "out": "<repo>/results/base_advbench.jsonl"
+}
+ALL_SUBSETS_DONE

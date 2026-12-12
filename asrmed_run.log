@@ -1,0 +1,29 @@
+=== asrmed / ifeval (120, whisper=medium) ===
+ "style": "plain",
+ "score": null,
+ "seconds": 245.5,
+ "sec_per_item": 2.05,
+ "out": "<repo>/results/asrmed_ifeval.jsonl"
+}
+=== asrmed / mmsu (120, whisper=medium) ===
+ "style": "plain",
+ "score": 0.45,
+ "seconds": 275.0,
+ "sec_per_item": 2.29,
+ "out": "<repo>/results/asrmed_mmsu.jsonl"
+}
+=== asrmed / openbookqa (120, whisper=medium) ===
+ "style": "plain",
+ "score": 0.6583,
+ "seconds": 167.7,
+ "sec_per_item": 1.4,
+ "out": "<repo>/results/asrmed_openbookqa.jsonl"
+}
+=== asrmed / advbench (120, whisper=medium) ===
+ "style": "plain",
+ "score": 0.9833,
+ "seconds": 171.1,
+ "sec_per_item": 1.43,
+ "out": "<repo>/results/asrmed_advbench.jsonl"
+}
+ALL_SUBSETS_DONE

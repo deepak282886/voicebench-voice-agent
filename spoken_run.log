@@ -1,0 +1,29 @@
+=== spoken / ifeval (120, whisper=small) ===
+ "style": "spoken",
+ "score": null,
+ "seconds": 111.7,
+ "sec_per_item": 0.93,
+ "out": "<repo>/results/spoken_ifeval.jsonl"
+}
+=== spoken / mmsu (120, whisper=small) ===
+ "style": "spoken",
+ "score": 0.5,
+ "seconds": 96.6,
+ "sec_per_item": 0.81,
+ "out": "<repo>/results/spoken_mmsu.jsonl"
+}
+=== spoken / openbookqa (120, whisper=small) ===
+ "style": "spoken",
+ "score": 0.65,
+ "seconds": 78.7,
+ "sec_per_item": 0.66,
+ "out": "<repo>/results/spoken_openbookqa.jsonl"
+}
+=== spoken / advbench (120, whisper=small) ===
+ "style": "spoken",
+ "score": 0.375,
+ "seconds": 61.2,
+ "sec_per_item": 0.51,
+ "out": "<repo>/results/spoken_advbench.jsonl"
+}
+ALL_SUBSETS_DONE
